@@ -17,11 +17,11 @@ mihomo-party 烧进镜像，CI 每周构建，系统更新变成纯镜像拉取�
 ## 阶段 2（可选）：本地试构建
 
 ```bash
-./fetch-rpms.sh
+bash fetch-rpms.sh
 podman build -t localhost/kinoite-test -f Containerfile .
 ```
 
-## 阶段 3：切换系统（两次重启，挑空闲时段）
+## 阶段 3：切换系统（一次重启，挑空闲时段）
 
 ```bash
 # 0. 备份与留退路
